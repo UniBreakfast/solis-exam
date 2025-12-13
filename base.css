@@ -1,0 +1,58 @@
+:root {
+  --text-red: #f1897b;
+  --text-green: #85bbb1;
+  --text-green-neon: #53f3cd;
+  --text-blue: #689ff2;
+  --text-white: #fff;
+  --text-gray-light: #bbbcc1;
+  --text-red-dark: #e54f3a;
+  --text-green-neon-dark: #02e0ab;
+  --colors-blue-deep: #161926;
+  --colors-gray-dark: #515773;
+  --font-family: "Lato", sans-serif;
+  --second-family: "Playfair Display", sans-serif;
+}
+
+body {
+  font-family: var(--font-family);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-inline: 15px;
+}
+
+h1 {
+  height: 1px;
+  overflow: hidden;
+  width: 1px;
+  position: absolute;
+  clip: rect(1px, 1px, 1px, 1px);
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+h2 em {
+  color: var(--text-green);
+}
+
+.action {
+  display: inline-block;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-red);
+  position: relative;
+
+  &::after {
+    content: "";
+    display: block;
+    position: absolute;
+    background: var(--text-red);
+    opacity: 0.3;
+    inset: 11px -7px -4px 10px;
+  }
+}

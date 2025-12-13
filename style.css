@@ -1,0 +1,83 @@
+body {
+  background-image: url(images/bg.png);
+  background-size: 100% auto;
+  background-repeat: no-repeat;
+}
+
+header {
+  height: 80px;
+  position: absolute;
+  inset: 30px 0 auto;
+  backdrop-filter: blur(7px);
+  background: linear-gradient(to right, transparent, #fff3, #fff6);
+
+  .container {
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  nav {
+    ul {
+      display: flex;
+      gap: 30px;
+    }
+  }
+}
+
+main {
+  padding-top: 140px;
+}
+
+#hero {
+  .intro {
+    max-width: 524px;
+
+    h2 {
+      font-family: var(--second-family);
+      font-weight: 400;
+      font-size: 44px;
+      line-height: 118%;
+      color: #262a3f;
+    }
+
+    p {
+      max-width: 440px;
+      opacity: 0.8;
+      font-weight: 300;
+      font-size: 18px;
+      line-height: 144%;
+      color: #262a3f;
+    }
+  }
+}
+
+#about {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  img {
+    width: 570px;
+    height: 670px;
+    margin-right: -100vw;
+  }
+
+  .card {
+    background: var(--text-white);
+    opacity: 0.9;
+    width: 770px;
+    height: 580px;
+    display: flex;
+    padding-block: 45px;
+  }
+
+  .counters {
+    width: 370px;
+    justify-content: center;
+    flex-shrink: 0;
+    display: grid;
+    gap: 40px;
+  }
+}
